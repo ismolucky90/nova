@@ -29,7 +29,7 @@ h2 { font-size:32px; margin-bottom:14px; line-height:1.2; }
   width:90%; height: 320px; object-fit:cover; border-radius:12px; display:block; 
 }
 .about-text { flex: 1; display: flex; flex-direction: column; justify-content: center;}
-.eyebrow { color:#5b4bdb; }
+.eyebrow { color:#2258d6; }
 .link { color:#5b4bdb; font-size:13px; font-weight:bold; }
 .services { padding:50px 60px; }
 .services-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; margin-top:24px; }
@@ -51,7 +51,8 @@ h2 { font-size:32px; margin-bottom:14px; line-height:1.2; }
 .why-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; margin-top:20px; }
 .why-grid h3 { font-size:16px; margin-bottom:10px; }
 .why-grid p { color:#cbd5e1; font-size:13px; line-height:1.6; }
-.contact { display:flex; justify-content:space-between; padding:50px 60px; background:#f8f9ff; }
+.contact { display:flex; justify-content:space-between; gap:40px; padding:60px 40px; background:#f8f9ff; }
+.contact-info { margin-left: auto; text-align: left; }
 .contact-info p { color:#0f172a; font-weight:600; }
 footer { background:#0f172a; color:#fff; display:flex; justify-content:space-between; padding:20px 60px; font-size:13px; }
 footer p { color:#cbd5e1; }
